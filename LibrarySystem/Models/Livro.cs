@@ -21,6 +21,7 @@ namespace LibrarySystem.Models
             Emprestado= emprestado;
         }
 
+        //override para que seja modificada posteriormente, tendo sua fla de emprestado ou disponivel mudada.
         public override string ToString()
         {
             return $"{Id}: {Titulo} por {Autor} - {(Emprestado ? "Emprestado" : "Disponível")}";

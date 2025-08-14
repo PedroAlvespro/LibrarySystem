@@ -3,28 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\controller\\bibliotecacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\controller\\bibliotecacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\services\\bibliotecaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\services\\bibliotecaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\controller\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\controller\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\models\\adm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\models\\adm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|c:\\users\\pedro\\source\\repos\\librarysystem\\librarysystem\\models\\adm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37A51891-99C0-4C18-8845-34E464557139}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\models\\adm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 149,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -49,38 +53,47 @@
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UsuarioService.cs",
-              "DocumentMoniker": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Services\\UsuarioService.cs",
-              "RelativeDocumentMoniker": "LibrarySystem\\Services\\UsuarioService.cs",
-              "ToolTip": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Services\\UsuarioService.cs",
-              "RelativeToolTip": "LibrarySystem\\Services\\UsuarioService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABPAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "BibliotecaController.cs",
+              "DocumentMoniker": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Controller\\BibliotecaController.cs",
+              "RelativeDocumentMoniker": "LibrarySystem\\Controller\\BibliotecaController.cs",
+              "ToolTip": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Controller\\BibliotecaController.cs",
+              "RelativeToolTip": "LibrarySystem\\Controller\\BibliotecaController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDkAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-06T13:19:58.057Z",
+              "WhenOpened": "2025-08-14T15:57:05.589Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Controller\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "LibrarySystem\\Controller\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Controller\\UsuarioController.cs",
+              "RelativeToolTip": "LibrarySystem\\Controller\\UsuarioController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwCwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:06:44.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "BibliotecaService.cs",
               "DocumentMoniker": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Services\\BibliotecaService.cs",
               "RelativeDocumentMoniker": "LibrarySystem\\Services\\BibliotecaService.cs",
               "ToolTip": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Services\\BibliotecaService.cs",
               "RelativeToolTip": "LibrarySystem\\Services\\BibliotecaService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwAsAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-06T13:08:51.593Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Adm.cs",
               "DocumentMoniker": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Models\\Adm.cs",
               "RelativeDocumentMoniker": "LibrarySystem\\Models\\Adm.cs",
@@ -88,8 +101,7 @@
               "RelativeToolTip": "LibrarySystem\\Models\\Adm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-06T13:02:42.096Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-06T13:02:42.096Z"
             },
             {
               "$type": "Document",
@@ -99,10 +111,9 @@
               "RelativeDocumentMoniker": "LibrarySystem\\Models\\Usuario.cs",
               "ToolTip": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Models\\Usuario.cs",
               "RelativeToolTip": "LibrarySystem\\Models\\Usuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-06T13:01:12.999Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-06T13:01:12.999Z"
             },
             {
               "$type": "Document",
@@ -112,20 +123,20 @@
               "RelativeDocumentMoniker": "LibrarySystem\\Models\\Livro.cs",
               "ToolTip": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Models\\Livro.cs",
               "RelativeToolTip": "LibrarySystem\\Models\\Livro.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAWwA0AAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA6wBcAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-06T12:55:37.082Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Program.cs",
               "RelativeDocumentMoniker": "LibrarySystem\\Program.cs",
               "ToolTip": "C:\\Users\\pedro\\source\\repos\\LibrarySystem\\LibrarySystem\\Program.cs",
               "RelativeToolTip": "LibrarySystem\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-06T12:54:34.893Z",
               "EditorCaption": ""
