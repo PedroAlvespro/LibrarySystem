@@ -10,8 +10,16 @@ namespace LibrarySystem.Controller
 {
     public class AdmController
     {
+        public readonly AdmService _service = new();
+        public readonly BibliotecaService _bibiotecaService = new();
 
-        public readonly AdmService _service;
+        private readonly BibliotecaService _bibliotecaService;
+
+        public AdmController(AdmService service, BibliotecaService bibliotecaService)
+        {
+            _service = service;
+            _bibliotecaService = bibliotecaService;
+        }
         public void MenuAdmController () 
         {
             int opcao;
@@ -19,7 +27,8 @@ namespace LibrarySystem.Controller
             {
                 Console.Clear();
                 Console.WriteLine("=== MENU DO ADMININSTRADOR ===");
-                Console.WriteLine("1. Logar Admin");
+                Console.WriteLine("1. Cadastrar Admin");
+                Console.WriteLine("2. Logar Admin e Cadastrar Livro.");
                 Console.WriteLine("0. Sair");
                 Console.Write("Escolha uma opção: ");
 
@@ -42,8 +51,51 @@ namespace LibrarySystem.Controller
                         Console.WriteLine("Digite seu ID");
                         int id = int.Parse(Console.ReadLine());
 
-                        Adm adm = new Adm(id, nome);
-                        _service.AdicionarAdm (adm);
+                        Adm admin = new Adm(id, nome);
+
+
+                        if (_service.AdicionarAdm(admin))
+                            Console.WriteLine(" Administrador cadastrado com sucesso!");
+                        else
+                            Console.WriteLine(" Administrador já existe (mesmo ID ou Nome).");
+                        break;
+
+                        case 2:
+                        Console.WriteLine("Digite seu nome");
+                        string nomead = Console.ReadLine();
+
+                        Console.WriteLine("Digite seu ID");
+                        int idd = int.Parse(Console.ReadLine());
+
+                        Adm adm2 = new Adm(idd, nomead);
+                        var auth = _service.LoginAdm (adm2);
+                        if (auth)
+                        {
+
+                            Console.Write("Escreva o Id do Livro: ");
+                            int idl = int.Parse(Console.ReadLine());
+
+                            Console.Write("Digite o titulo livro: ");
+                            string titulo = Console.ReadLine();
+
+                            Console.Write("Digite o nome do autor: ");
+                            string nomeautor = Console.ReadLine();
+
+                            bool emprestado = false;
+
+                            Livro livro = new Livro(idl, titulo, nomeautor, emprestado);
+
+                            _bibiotecaService.AdicionarLivro(livro);
+
+                            Console.WriteLine("Livro cadastrado com sucesso!");
+                        }
+                        else
+                        {
+                            Console.WriteLine("Login inválido! Nome ou ID incorretos.");
+                        }
+
+                        Console.WriteLine();
+
                         break;
 
                         default:

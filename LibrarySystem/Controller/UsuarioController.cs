@@ -8,6 +8,11 @@ namespace LibrarySystem.Controller
     {
         public readonly UsuarioService usuarioService = new();
 
+        public UsuarioController(UsuarioService usuarioService)
+        {
+            usuarioService = usuarioService;
+        }
+
         public void Menu()
         {
             int opcao;
